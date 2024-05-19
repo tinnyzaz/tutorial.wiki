@@ -50,6 +50,4 @@ For lyrics that are cut off mid-sentence, just start where Suno left off. Don't 
 
 Do this until you like what you've got, or until you hate it and decide to start over! Hope this helps.
 
-
-
-![image](https://github.com/tinnyzaz/tutorial/assets/167410814/b3201671-cfa5-4eaf-a47a-62ebc8edf714)
+Here is a playlist of the results: https://suno.com/playlist/c0843f20-834d-4d58-ad2a-7998d0a64caf
